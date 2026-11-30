@@ -9,12 +9,32 @@
 </head>
 <body>
     <header>
-        <h1>Acompanhamento Acadêmico</h1>
-        <p id="hoje" class="sub"></p>
+        <div class="topo">
+            <div>
+                <h1>Acompanhamento Acadêmico</h1>
+                <p id="hoje" class="sub"></p>
+            </div>
+            <button id="botao-config" class="icone" title="Conexão com o GitHub">⚙</button>
+        </div>
+
+        <!-- Painel de conexão com o GitHub (fica escondido até clicar na engrenagem) -->
+        <form id="config" class="config escondida" autocomplete="off">
+            <p class="sub">Conecte ao GitHub para salvar os cliques. O token fica guardado só neste aparelho.</p>
+            <label>Usuário <input id="cfg-usuario" required></label>
+            <label>Repositório <input id="cfg-repositorio" required></label>
+            <label>Branch <input id="cfg-branch" value="main" required></label>
+            <label>Token <input id="cfg-token" type="password" placeholder="github_pat_..." required></label>
+            <div class="acoes">
+                <button type="submit">Conectar</button>
+                <button type="button" id="cfg-desconectar" class="secundario">Desconectar</button>
+            </div>
+        </form>
+
         <nav>
             <button data-aba="calendario">Calendário</button>
             <button data-aba="checklist">Disciplinas</button>
         </nav>
+        <p id="sync" class="sync"></p>
     </header>
 
     <main>
