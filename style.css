@@ -1,0 +1,164 @@
+/* ---------- Base ---------- */
+:root {
+    --fundo: #000;
+    --superficie: #0d0d0d;
+    --borda: #1f1f1f;
+    --texto: #e6e6e6;
+    --suave: #7a7a7a;
+    --ok: #4ade80;
+    --atencao: #facc15;
+    --risco: #f87171;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background: var(--fundo);
+    color: var(--texto);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 32px 20px 64px;
+}
+
+.escondida { display: none !important; }
+
+/* ---------- Cabeçalho e abas ---------- */
+header { margin-bottom: 32px; }
+
+h1 { font-size: 20px; font-weight: 600; letter-spacing: -0.01em; }
+
+.sub { color: var(--suave); font-size: 13px; margin-top: 2px; }
+
+nav { display: flex; gap: 8px; margin-top: 20px; }
+
+nav button {
+    background: none;
+    border: 1px solid var(--borda);
+    color: var(--suave);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+nav button:hover { color: var(--texto); }
+
+nav button.ativa {
+    background: var(--texto);
+    border-color: var(--texto);
+    color: var(--fundo);
+}
+
+/* ---------- Erro ---------- */
+.erro {
+    border: 1px solid var(--risco);
+    color: var(--risco);
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* ---------- Checklist ---------- */
+.faculdade { margin-bottom: 40px; }
+
+.faculdade > h2 {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    color: var(--suave);
+    margin-bottom: 12px;
+}
+
+.materia {
+    background: var(--superficie);
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 12px;
+}
+
+.materia header { display: flex; justify-content: space-between; align-items: baseline; margin: 0; }
+
+.materia h3 { font-size: 15px; font-weight: 600; }
+
+.sigla { font-size: 11px; color: var(--suave); letter-spacing: 0.08em; }
+
+.faltas { font-size: 13px; margin-top: 4px; display: flex; align-items: center; gap: 8px; }
+
+.faltas::before {
+    content: "";
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+.nivel-ok      { color: var(--ok); }
+.nivel-atencao { color: var(--atencao); }
+.nivel-limite,
+.nivel-reprovado { color: var(--risco); }
+
+.faltas .detalhe { color: var(--suave); }
+
+/* ---------- Lista de eventos (usada nas duas abas) ---------- */
+.eventos { list-style: none; margin-top: 12px; }
+
+.evento {
+    display: grid;
+    grid-template-columns: 20px 1fr auto;
+    gap: 10px;
+    align-items: center;
+    padding: 8px 0;
+    border-top: 1px solid var(--borda);
+    font-size: 14px;
+}
+
+.evento .marcador { text-align: center; color: var(--suave); }
+.evento .info small { color: var(--suave); font-size: 12px; margin-left: 6px; }
+.evento .status { font-size: 12px; color: var(--suave); }
+
+.status-fui .marcador,
+.status-entregue .marcador,
+.status-fui .status,
+.status-entregue .status { color: var(--ok); }
+
+.status-faltei .marcador,
+.status-faltei .status { color: var(--risco); }
+
+.status-fui .info,
+.status-entregue .info { color: var(--suave); text-decoration: line-through; }
+
+.evento.atrasado .status { color: var(--atencao); }
+
+/* ---------- Calendário (agenda) ---------- */
+.dia { margin-bottom: 24px; }
+
+.dia h2 {
+    font-size: 14px;
+    font-weight: 600;
+    display: flex;
+    gap: 10px;
+    align-items: baseline;
+}
+
+.dia h2 .relativo { font-size: 12px; font-weight: 400; color: var(--suave); }
+
+.dia.hoje h2 { color: var(--atencao); }
+.dia.hoje h2 .relativo { color: var(--atencao); }
+
+.dia.passado { opacity: 0.4; }
+
+.tag {
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    color: var(--suave);
+    border: 1px solid var(--borda);
+    border-radius: 4px;
+    padding: 1px 5px;
+    margin-right: 6px;
+}
+
+.vazio { color: var(--suave); font-size: 14px; }

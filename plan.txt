@@ -1,0 +1,31 @@
+eventos:
+IFAL:
+FNDB, aula (01/12)
+FNDB, aula (07/12)
+FNDB, prova (14/12)
+SOPE, prova (01/12)
+ESTD, aula (02/12)
+ESTD, prova (03/12)
+MEPC, aula (02/12)
+MEPC, prova (07/12)
+MEPC, trabalho (09/12)
+MEPC, aula (14/12)
+ESTA, aula (04/12)
+
+UMJ:
+Arquitetura, atividade (15/12)
+Arquitetura, prova (15/12)
+Engenharia, atividade (15/12)
+Engenharia, prova (15/12)
+Estrutura, atividade (15/12)
+Estrutura, prova (15/12)
+Redes, atividade (15/12)
+Redes, atividade (15/12)
+Extensao, trabalho (15/12)
+
+faltas ifal:
+- Fundamentos de Bancos de Dados: 14/20, 
+- Sistemas Operacionais: 16/20, 
+- Estrutura de Dados: 14/20 
+- Metodologia científica: 10/20, 
+- Estatística aplicada: 20/20: 
