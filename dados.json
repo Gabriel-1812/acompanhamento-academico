@@ -1,100 +1,200 @@
 {
-    "faculdades": [
-      {
-        "nome": "IFAL",
-        "faltasPorAula": 2,
-        "materias": [
-          {
-            "sigla": "FNDB",
-            "nome": "Fundamentos de Bancos de Dados",
-            "faltasIniciais": 14,
-            "limiteFaltas": 20,
-            "eventos": [
-              { "id": 1, "tipo": "aula", "data": "2026-12-01", "status": "pendente" },
-              { "id": 2, "tipo": "aula", "data": "2026-12-07", "status": "pendente" },
-              { "id": 3, "tipo": "prova", "data": "2026-12-14", "status": "pendente" }
-            ]
-          },
-          {
-            "sigla": "SOPE",
-            "nome": "Sistemas Operacionais",
-            "faltasIniciais": 16,
-            "limiteFaltas": 20,
-            "eventos": [
-              { "id": 4, "tipo": "prova", "data": "2026-12-01", "status": "pendente" }
-            ]
-          },
-          {
-            "sigla": "ESTD",
-            "nome": "Estrutura de Dados",
-            "faltasIniciais": 14,
-            "limiteFaltas": 20,
-            "eventos": [
-              { "id": 5, "tipo": "aula", "data": "2026-12-02", "status": "pendente" },
-              { "id": 6, "tipo": "prova", "data": "2026-12-03", "status": "pendente" }
-            ]
-          },
-          {
-            "sigla": "MEPC",
-            "nome": "Metodologia e Pesquisa",
-            "faltasIniciais": 10,
-            "limiteFaltas": 20,
-            "eventos": [
-              { "id": 7, "tipo": "aula", "data": "2026-12-02", "status": "pendente" },
-              { "id": 8, "tipo": "prova", "data": "2026-12-07", "status": "pendente" },
-              { "id": 9, "tipo": "projeto", "data": "2026-12-09", "status": "pendente" },
-              { "id": 10, "tipo": "aula", "data": "2026-12-14", "status": "pendente" }
-            ]
-          },
-          {
-            "sigla": "ESTA",
-            "nome": "Estatística Aplicada",
-            "faltasIniciais": 20,
-            "limiteFaltas": 20,
-            "eventos": [
-              { "id": 11, "tipo": "aula", "data": "2026-12-04", "status": "pendente" }
-            ]
-          }
-        ]
-      },
-      {
-        "nome": "UMJ",
-        "materias": [
-          {
-            "nome": "Arquitetura",
-            "eventos": [
-              { "id": 12, "tipo": "atividade", "data": "2026-12-15", "status": "pendente" },
-              { "id": 13, "tipo": "prova", "data": "2026-12-15", "status": "pendente" }
-            ]
-          },
-          {
-            "nome": "Engenharia",
-            "eventos": [
-              { "id": 14, "tipo": "atividade", "data": "2026-12-15", "status": "pendente" },
-              { "id": 15, "tipo": "prova", "data": "2026-12-15", "status": "pendente" }
-            ]
-          },
-          {
-            "nome": "Estrutura",
-            "eventos": [
-              { "id": 16, "tipo": "atividade", "data": "2026-12-15", "status": "pendente" },
-              { "id": 17, "tipo": "prova", "data": "2026-12-15", "status": "pendente" }
-            ]
-          },
-          {
-            "nome": "Redes",
-            "eventos": [
-              { "id": 18, "tipo": "atividade", "data": "2026-12-15", "status": "pendente" },
-              { "id": 19, "tipo": "prova", "data": "2026-12-15", "status": "pendente" }
-            ]
-          },
-          {
-            "nome": "Extensão",
-            "eventos": [
-              { "id": 20, "tipo": "projeto", "data": "2026-12-15", "status": "pendente" }
-            ]
-          }
-        ]
-      }
-    ]
-  }
+  "faculdades": [
+    {
+      "nome": "IFAL",
+      "faltasPorAula": 2,
+      "materias": [
+        {
+          "sigla": "FNDB",
+          "nome": "Fundamentos de Bancos de Dados",
+          "faltasIniciais": 14,
+          "limiteFaltas": 20,
+          "eventos": [
+            {
+              "id": 1,
+              "tipo": "aula",
+              "data": "2026-12-01",
+              "status": "pendente"
+            },
+            {
+              "id": 2,
+              "tipo": "aula",
+              "data": "2026-12-07",
+              "status": "pendente"
+            },
+            {
+              "id": 3,
+              "tipo": "prova",
+              "data": "2026-12-14",
+              "status": "pendente"
+            }
+          ]
+        },
+        {
+          "sigla": "SOPE",
+          "nome": "Sistemas Operacionais",
+          "faltasIniciais": 16,
+          "limiteFaltas": 20,
+          "eventos": [
+            {
+              "id": 4,
+              "tipo": "prova",
+              "data": "2026-12-01",
+              "status": "pendente"
+            }
+          ]
+        },
+        {
+          "sigla": "ESTD",
+          "nome": "Estrutura de Dados",
+          "faltasIniciais": 14,
+          "limiteFaltas": 20,
+          "eventos": [
+            {
+              "id": 5,
+              "tipo": "aula",
+              "data": "2026-12-02",
+              "status": "pendente"
+            },
+            {
+              "id": 6,
+              "tipo": "prova",
+              "data": "2026-12-03",
+              "status": "pendente"
+            }
+          ]
+        },
+        {
+          "sigla": "MEPC",
+          "nome": "Metodologia e Pesquisa",
+          "faltasIniciais": 10,
+          "limiteFaltas": 20,
+          "eventos": [
+            {
+              "id": 7,
+              "tipo": "aula",
+              "data": "2026-12-02",
+              "status": "pendente"
+            },
+            {
+              "id": 8,
+              "tipo": "prova",
+              "data": "2026-12-07",
+              "status": "pendente"
+            },
+            {
+              "id": 9,
+              "tipo": "projeto",
+              "data": "2026-12-09",
+              "status": "pendente"
+            },
+            {
+              "id": 10,
+              "tipo": "aula",
+              "data": "2026-12-14",
+              "status": "pendente"
+            }
+          ]
+        },
+        {
+          "sigla": "ESTA",
+          "nome": "Estatística Aplicada",
+          "faltasIniciais": 20,
+          "limiteFaltas": 20,
+          "eventos": [
+            {
+              "id": 11,
+              "tipo": "aula",
+              "data": "2026-12-04",
+              "status": "pendente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "UMJ",
+      "materias": [
+        {
+          "nome": "Arquitetura",
+          "eventos": [
+            {
+              "id": 12,
+              "tipo": "atividade",
+              "data": "2026-12-15",
+              "status": "entregue"
+            },
+            {
+              "id": 13,
+              "tipo": "prova",
+              "data": "2026-12-15",
+              "status": "pendente"
+            }
+          ]
+        },
+        {
+          "nome": "Engenharia",
+          "eventos": [
+            {
+              "id": 14,
+              "tipo": "atividade",
+              "data": "2026-12-15",
+              "status": "pendente"
+            },
+            {
+              "id": 15,
+              "tipo": "prova",
+              "data": "2026-12-15",
+              "status": "pendente"
+            }
+          ]
+        },
+        {
+          "nome": "Estrutura",
+          "eventos": [
+            {
+              "id": 16,
+              "tipo": "atividade",
+              "data": "2026-12-15",
+              "status": "pendente"
+            },
+            {
+              "id": 17,
+              "tipo": "prova",
+              "data": "2026-12-15",
+              "status": "pendente"
+            }
+          ]
+        },
+        {
+          "nome": "Redes",
+          "eventos": [
+            {
+              "id": 18,
+              "tipo": "atividade",
+              "data": "2026-12-15",
+              "status": "pendente"
+            },
+            {
+              "id": 19,
+              "tipo": "prova",
+              "data": "2026-12-15",
+              "status": "pendente"
+            }
+          ]
+        },
+        {
+          "nome": "Extensão",
+          "eventos": [
+            {
+              "id": 20,
+              "tipo": "projeto",
+              "data": "2026-12-15",
+              "status": "pendente"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
