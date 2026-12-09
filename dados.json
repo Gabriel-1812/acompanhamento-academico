@@ -128,7 +128,7 @@
               "id": 13,
               "tipo": "prova",
               "data": "2026-12-15",
-              "status": "pendente"
+              "status": "entregue"
             }
           ]
         },
@@ -145,7 +145,7 @@
               "id": 15,
               "tipo": "prova",
               "data": "2026-12-15",
-              "status": "pendente"
+              "status": "entregue"
             }
           ]
         },
